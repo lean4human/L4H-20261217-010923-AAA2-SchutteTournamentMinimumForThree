@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010923-AAA2-SchutteTournamentMinimumForThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "37c9306c05e2e0491250bea54297fd949a8a274cccc3fb75a67bfdd94531a5cc",
+      "source": {
+        "revision": "7dca1ea9c03c9b8b0280b9cac412847aa36811ee",
+        "path": "README.md",
+        "sha256": "d86b8e302959653b02dfe01f1b9680c078984496c966c05a0972142e335c946d",
+        "authors": [
+          "Esther Szekeres",
+          "George Szekeres"
+        ],
+        "locator": "Printed p. 293, exact minimum for property S with parameter three",
+        "prior_credit": "Esther and George Szekeres determined the exact minimum in 1965. Erdős records the result in his 1982 retrospective."
+      },
+      "reading": {
+        "en": {
+          "statement": "The smallest order of a tournament in which every set of $3$ vertices has a common external dominator is $19$. Order $19$ is attained and every admissible order is at least $19$.",
+          "title": "Minimum order in Schütte’s tournament problem for triples",
+          "value": "The target certifies an attaining tournament and excludes every smaller order."
+        },
+        "zh": {
+          "statement": "若要求每个含 $3$ 个顶点的集合都有同一个集合外顶点支配其中各点，则满足这一要求的竞赛图最小阶为 $19$。存在一个 $19$ 阶例子，且每个可行阶数都至少为 $19$。",
+          "title": "Schütte 竞赛图问题的三点集情形最小阶",
+          "value": "目标同时验证达到该阶数的竞赛图存在，并排除所有更小阶数。"
+        }
+      }
+    }
+  }
 }
